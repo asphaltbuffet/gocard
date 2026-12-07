@@ -3,7 +3,7 @@ module github.com/asphaltbuffet/gocard
 go 1.26.5
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/stretchr/testify v1.12.1
 )
 
